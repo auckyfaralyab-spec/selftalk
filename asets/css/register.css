@@ -1,0 +1,120 @@
+/* font poppins biar estetik */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fafafa;
+    margin: 0;
+    display: flex;
+    flex-direction: column; /* biar bisa naruh teks di bawah kotak */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* kotak utama melengkung */
+.login-container {
+    background-color: white;
+    padding: 40px 40px;
+    border-radius: 30px; 
+    box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* logo area */
+.logo-area {
+    background-color: #fff1f1; /* box pink tipis buat icon */
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 20px auto;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h2 { margin: 0; font-size: 26px; font-weight: 700; color: #1a1a1a; }
+p.subtitle { color: #888; margin: 5px 0 30px 0; font-size: 14px; }
+
+/* atur inputan */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.input-group label span {
+    color: #e3242b;
+    margin-right: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #f0f0f0; /* border tipis */
+    border-radius: 12px;
+    background-color: #f8f9fa; /* abu muda banget */
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #e3242b;
+    background-color: #fff;
+}
+
+/* tombol daftar merah */
+.btn-login {
+    width: 100%;
+    background-color: #e3242b;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #b31d22;
+    transform: translateY(-2px);
+}
+
+/* teks bawah */
+.footer-text {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #666;
+}
+
+.footer-text a {
+    color: #e3242b;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* tulisan enkripsi di luar kotak */
+.encryption-text {
+    margin-top: 25px;
+    font-size: 11px;
+    color: #bbb;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
